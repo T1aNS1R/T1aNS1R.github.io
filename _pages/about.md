@@ -18,6 +18,7 @@ redirect_from:
 - Just keep building, never stop.
   
 # News
+- *2026.9*: Congrats! Our two papers have been accepted by TMM and MIR!
 - *2026.8*: Congrats! Our two papers have been accepted by EMNLP 2026!
 - *2026.7*: Congrats! Our two papers have been accepted by ACM MM 2026!
 - *2026.6*: Congrats! Our paper has been accepted by ECCV 2026! 
