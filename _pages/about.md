@@ -18,6 +18,7 @@ redirect_from:
 - Just keep building, never stop.
   
 # News
+- *2026.11*: Congratulations! Our paper has been accepted by ICLR 2027!
 - *2026.9*: Congratulations! Our paper has been accepted as an **spotlight** (292/30709=0.95%) at NeurIPS 2026!
 - *2026.9*: Congrats! Our two papers have been accepted by TMM and MIR!
 - *2026.8*: Congrats! Our two papers have been accepted by EMNLP 2026!
@@ -25,7 +26,6 @@ redirect_from:
 - *2026.6*: Congrats! Our paper has been accepted by ECCV 2026! 
 - *2026.4*: Congrats! Our eight papers (4 main and 4 findings) have been accepted by ACL 2026!
 - *2026.2*: Congrats! Our paper has been accepted by CVPR 2026! 
-- *2025.11*: Congrats! Our two papers have been accepted by AAAI 2026!
 
 # Selected Publications
 \* for corresponding author, <sup>\#</sup> for equal contribution.
