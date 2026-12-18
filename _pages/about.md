@@ -61,7 +61,23 @@ redirect_from:
 
 <div id="busuanzi_container_site_uv" style="display: none;">
   <div style="margin-top: 2rem; padding-top: 0.75rem; border-top: 1px solid #e5e7eb; text-align: center; color: #606870; font-size: 0.875rem;">
-    Visitors: <strong id="busuanzi_value_site_uv"></strong>
+    Visitor No. <strong id="visitor-number"></strong>
+    <span id="busuanzi_value_site_uv" hidden></span>
   </div>
 </div>
+<script>
+  (() => {
+    const firstNumber = 4169;
+    const count = document.getElementById('busuanzi_value_site_uv');
+    const number = document.getElementById('visitor-number');
+    const observer = new MutationObserver(() => {
+      const visitors = Number(count.textContent);
+      if (Number.isSafeInteger(visitors) && visitors > 0) {
+        number.textContent = (firstNumber + visitors - 1).toLocaleString('en-US');
+        observer.disconnect();
+      }
+    });
+    observer.observe(count, {childList: true, characterData: true, subtree: true});
+  })();
+</script>
 <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
